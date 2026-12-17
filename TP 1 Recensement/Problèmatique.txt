@@ -1,0 +1,9 @@
+
+
+Auxerre perd-elle des habitants plus rapidement que les autres grandes communes de l’Yonne ?
+
+
+Chercher les 10 plus grande de l'Yonne 
+Comparé la population entre 2008 - 2023 des 10 plus grande communes (en comptant Auxerre)
+Faire une statistique de la perte d'habitants des communes (indivuellement et aussi en %)
+Enfin faire la comparaison avec Auxerre et les autres communes et meme faire Auxerre et globalement
